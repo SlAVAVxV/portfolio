@@ -1,13 +1,26 @@
 # 🚀 Портфолио прикладных и исследовательских проектов
 
 **Специальность:** Прикладная информатика (Искусственный интеллект и большие данные)  
-**Автор:** Вячеслав Саранчин (`SIAVAVxV`)
+**Автор:** Вячеслав Саранчин ([`SIAVAVxV`](https://github.com))
 
 Здесь собраны мои ключевые разработки на Python: от оптимизации нейросетей для промышленного компьютерного зрения и REST API сервисов до Telegram-ботов в Docker и проектирования баз данных.
 
 ---
 
-## 📂 Содержание репозитория
+## 📊 Навигация по проектам
+
+| Проект | Направление | Стек технологий | Ключевой результат |
+| :--- | :--- | :--- | :--- |
+| **[GPU Optimization](./svyaz-automatika-gpu-optimization)** | Computer Vision / MLOps | `PyTorch`, `FP16`, `torch.compile` | **Ускорение инференса ResNet-50 в 2 раза** для ООО «Связь Автоматика» |
+| **[Doc Verification API](./ml)** | Backend / OCR + NLP | `Python`, `FastAPI`, `OCR`, `NLP` | REST API для автоматической проверки проектной документации |
+| **[Predictive Maintenance](./ml)** | Industrial AI / Time Series | `PyTorch`, `LSTM Autoencoder` | Поиск аномалий в телеметрии промышленного оборудования |
+| **[Equipment Recommender](./ml)** | Machine Learning | `Python`, `CatBoost`, `SQL` | ML-система подбора оборудования под технические требования |
+| **[Telegram-бот «Синергия»](./tg-bot)** | Bots / Backend | `Python`, `SQLite`, `Docker` | Бот для абитуриентов с админ-панелью и статистикой в Docker |
+| **[Схема БД](./database)** | Data Engineering | `SQL`, `Relational DB` | Нормализованная база данных для учета клиентов и заказов |
+
+---
+
+## 📂 Подробное описание
 
 ### 1. ⚡ Оптимизация GPU для ИИ (проект для ООО «Связь Автоматика»)
 * **Папка:** [`svyaz-automatika-gpu-optimization/`](./svyaz-automatika-gpu-optimization)
@@ -38,16 +51,7 @@
 
 ---
 
-## 🛠 Технологический стек
+## 📬 Связаться со мной
 
-* **Языки:** Python, SQL, HTML, CSS, JavaScript
-* **Фреймворки:** FastAPI, Python Telegram Bot API
-* **ML / DL / CV:** PyTorch, CatBoost, Hugging Face Transformers, OpenCV
-* **Инструменты и БД:** Docker, Git, PostgreSQL, SQLite, REST API (OpenAPI), JWT
-
----
-
-## 📬 Контакты
-
-[![Telegram](https://shields.io)](https://t.me)  
-📧 **Email:** svyacheslaw21@gmail.com
+[![Telegram](https://shields.io)](https://t.me)
+[![Email](https://shields.io)](mailto:svyacheslaw21@gmail.com)
