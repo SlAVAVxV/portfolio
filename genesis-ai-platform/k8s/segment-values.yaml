@@ -1,0 +1,12 @@
+replicaCount: 2
+image:
+  repository: registry.example.com/segment
+  tag: "1.2.0"
+resources:
+  limits:
+    nvidia.com/gpu: 1
+autoscaling:
+  enabled: true
+  minReplicas: 2
+  maxReplicas: 8
+  targetGPUUtilization: 75

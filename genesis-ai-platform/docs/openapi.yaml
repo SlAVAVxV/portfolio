@@ -1,0 +1,31 @@
+openapi: 3.0.3
+info:
+  title: Genesis AI Platform API
+  description: REST API для преобразования видеоконтента в интерактивные игровые уровни
+  version: 1.2.0
+servers:
+  - url: http://127.0.0.1:8000/api/v1
+    description: Local development server
+paths:
+  /upload:
+    post:
+      summary: Загрузка видеофайла для обработки
+      responses:
+        '200':
+          description: Успешная загрузка (возвращает project_id и статус queued)
+        '400':
+          description: Ошибка валидации формата или размера
+  /project/{id}/status:
+    get:
+      summary: Получение текущего статуса обработки проекта
+      responses:
+        '200':
+          description: Текущий статус и прогресс в процентах
+        '404':
+          description: Проект не найден
+  /project/{id}/download:
+    get:
+      summary: Скачивание готового игрового пакета (UnityPackage / .uplugin)
+      responses:
+        '200':
+          description: Zip-архив с готовым уровнем
