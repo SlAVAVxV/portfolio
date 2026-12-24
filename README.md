@@ -5,7 +5,7 @@
 **Специальность:** Прикладная информатика (Искусственный интеллект и большие данные)  
 **Автор:** Вячеслав Саранчин (`SIAVAVxV`)
 
-💬 **Telegram:** [@AIGenesiss] (https://t.me) &nbsp;·&nbsp; 📧 **Email:** svyacheslaw21@gmail.com
+💬 **Telegram:** (https://t.me/@AIGenesiss) &nbsp;·&nbsp; 📧 **Email:** svyacheslaw21@gmail.com
 
 </div>
 
