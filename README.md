@@ -3,9 +3,10 @@
 # 🚀 Портфолио прикладных и исследовательских проектов
 
 **Специальность:** Прикладная информатика (Искусственный интеллект и большие данные)  
-**Автор:** Вячеслав Саранчин (`SIAVAVxV`)
+**Автор:** Вячеслав Саранчин ([`SIAVAVxV`](https://github.com/SIAVAVxV))
 
-💬 **Telegram:** https://t.me/AIGenesiss &nbsp;·&nbsp; 📧 **Email:** svyacheslaw21@gmail.com
+[![Telegram](https://img.shields.io/badge/Telegram-@AIGenesiss-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/AIGenesiss)
+[![Email](https://img.shields.io/badge/Email-svyacheslaw21@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:svyacheslaw21@gmail.com)
 
 </div>
 
