@@ -7,6 +7,7 @@
 
 [![Telegram](https://img.shields.io/badge/Telegram-@AIGenesiss-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/AIGenesiss)
 [![Email](https://img.shields.io/badge/Email-svyacheslaw21@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:svyacheslaw21@gmail.com)
+[![Profile](https://img.shields.io/badge/На_главную_профиля-SIAVAVxV-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SIAVAVxV)
 
 </div>
 
